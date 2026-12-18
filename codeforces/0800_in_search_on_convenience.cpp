@@ -14,14 +14,8 @@ int main(){
         cin>>y0;
         cin>>r;
 
-        int C=(x0*x0)-(r*r);
-        int det = 4*C;
-
-        int det2 = sqrt(4-det);
-
-        int x= (2+det2)/2;
-
-        cout<<x<<" "<<0;
+        int x = x0-r;
+        cout<<x<<" "<<y0<<endl;
     }
     return 0;
 }
